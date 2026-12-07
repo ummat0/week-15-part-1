@@ -10,6 +10,7 @@ class invalidRangeException {};
 
 char character(char start, int offset);
 
+// test character function with values
 int main(){
     try{
         cout << character('a', 1) << endl;
